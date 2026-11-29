@@ -22,8 +22,10 @@ Scribble.rs 是一个可在自有 NAS 上运行的容器应用。
 ## Docker 运行示例
 
 ```bash
-docker run -d --name scribble-rs --restart unless-stopped -e TZ=Asia/Shanghai biosmarcel/scribble.rs:v0.9.14
+docker compose up -d
 ```
+
+The compose file follows the [upstream Docker instructions](https://github.com/scribble-rs/scribble.rs#docker): host port 10157 maps to the container's HTTP/WebSocket port 8080 and `PORT=8080` is explicit. Scribble.rs keeps game state in memory and has no persistent user data directory to mount.
 
 如应用提供 Web UI，请根据上游文档和镜像暴露端口配置 TOS 应用端口映射；不要直接复用系统保留端口。数据目录应映射到 NAS 应用数据目录，以便升级和备份。
 
