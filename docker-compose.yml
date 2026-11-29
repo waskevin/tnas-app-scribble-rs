@@ -1,0 +1,9 @@
+services:
+  scribble-rs:
+    image: biosmarcel/scribble.rs:v0.9.14
+    restart: unless-stopped
+    ports:
+      - "10157:8080"
+    environment:
+      TZ: Asia/Shanghai
+      PORT: "8080"
