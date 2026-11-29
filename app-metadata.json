@@ -1,0 +1,13 @@
+{
+  "name": "Scribble.rs",
+  "source": "https://github.com/scribble-rs/scribble.rs",
+  "docker_image": "biosmarcel/scribble.rs:v0.9.14",
+  "version": "v0.9.14",
+  "repository": "https://github.com/waskevin/tnas-app-scribble-rs",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "description": "Scribble.rs is a privacy-respecting self-hosted web drawing game server; it is stateless and exposes a WebSocket-enabled HTTP interface.",
+  "submission_status": "not_submitted"
+}
