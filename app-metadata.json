@@ -8,6 +8,5 @@
     "linux/amd64",
     "linux/arm64"
   ],
-  "description": "Scribble.rs is a privacy-respecting self-hosted web drawing game server; it is stateless and exposes a WebSocket-enabled HTTP interface.",
-  "submission_status": "submitted_pending_review"
+  "description": "Scribble.rs is a privacy-respecting self-hosted web drawing game server; it is stateless and exposes a WebSocket-enabled HTTP interface."
 }
